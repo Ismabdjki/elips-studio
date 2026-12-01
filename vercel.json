@@ -1,6 +1,14 @@
 {
   "rewrites": [
     {
+      "source": "/flou",
+      "destination": "/guide-flou.html"
+    },
+    {
+      "source": "/guide-flou",
+      "destination": "/guide-flou.html"
+    },
+    {
       "source": "/sitemap.xml",
       "destination": "/api/sitemap"
     },
