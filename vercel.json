@@ -1,6 +1,14 @@
 {
   "rewrites": [
     {
+      "source": "/id4",
+      "destination": "/guide-id4.html"
+    },
+    {
+      "source": "/guide-id4",
+      "destination": "/guide-id4.html"
+    },
+    {
       "source": "/flou",
       "destination": "/guide-flou.html"
     },
