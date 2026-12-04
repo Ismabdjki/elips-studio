@@ -1,6 +1,14 @@
 {
   "rewrites": [
     {
+      "source": "/light",
+      "destination": "/guide-light.html"
+    },
+    {
+      "source": "/guide-light",
+      "destination": "/guide-light.html"
+    },
+    {
       "source": "/tracking",
       "destination": "/guide-tracking.html"
     },
