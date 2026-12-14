@@ -77,6 +77,14 @@
       "destination": "/guide-retour.html"
     },
     {
+      "source": "/3d",
+      "destination": "/guide-3d.html"
+    },
+    {
+      "source": "/guide-3d",
+      "destination": "/guide-3d.html"
+    },
+    {
       "source": "/sharingan",
       "destination": "/guide-sharingan.html"
     },
