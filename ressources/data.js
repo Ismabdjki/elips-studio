@@ -5,6 +5,7 @@
 //  Copie une ligne, change les valeurs, enregistre, pousse sur GitHub. C'est tout.
 // ─────────────────────────────────────────────────────────────
 window.RESSOURCES = [
+  { date: "2026-12-18", motCle: "FONT",      titre: "4 combos de polices pour tes vidéos", phrase: "Les polices de mon reel, une grasse et une manuscrite, avec le lien pour télécharger chacune.", lien: "/font", bouton: "Voir les polices", statut: "dispo" },
   { date: "2026-12-18", motCle: "PLUGIN",      titre: "Mes transitions pour Premiere Pro", phrase: "Le plugin gratuit : 29 film burn et light leak avec leur son, à glisser sur ta coupe en 16:9 ou 9:16.", lien: "/plugin", bouton: "Télécharger le plugin", statut: "dispo" },
   { date: "2026-12-14", motCle: "3D",        titre: "Tes objets 3D avec Claude et Blender", phrase: "Connecte Blender à Claude et crée des objets 3D simples pour ta DA, sans savoir faire de 3D.", lien: "/3d",        bouton: "Ouvrir le guide", statut: "dispo" },
   { date: "2026-12-04", motCle: "LIGHT",     titre: "Ton setup lumière à 50 €",              phrase: "Les liens des produits et où placer chaque lumière pour une image ciné sans claquer 300 €.",   lien: "/light",     bouton: "Ouvrir le guide", statut: "dispo" },

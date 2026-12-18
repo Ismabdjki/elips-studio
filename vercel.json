@@ -1,6 +1,14 @@
 {
   "rewrites": [
     {
+      "source": "/font",
+      "destination": "/guide-font.html"
+    },
+    {
+      "source": "/guide-font",
+      "destination": "/guide-font.html"
+    },
+    {
       "source": "/plugin",
       "destination": "/guide-transitions.html"
     },

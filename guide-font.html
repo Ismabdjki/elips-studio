@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Guide Font — 4 combos de polices pour tes vidéos | Isma</title>
+  <meta name="description" content="Les 4 combos de polices de mon reel : une police grasse en haut, une manuscrite en dessous. Les noms, où les télécharger et comment les utiliser dans tes vidéos.">
+
+    <link rel="stylesheet" href="design-system.css">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="projet.css">
+  <link rel="stylesheet" href="blog.css">
+
+  <style>
+    /* ============================================
+       LEAD MAGNET — SCOPED STYLES
+       ============================================ */
+    .lead-intro {
+      padding: var(--space-xl) 0 var(--space-lg);
+      background: var(--color-bg);
+    }
+    .lead-intro__inner {
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 0 32px;
+    }
+    .lead-intro__lead {
+      font-size: var(--text-md);
+      line-height: 1.7;
+      color: var(--color-gray-800);
+      margin-bottom: var(--space-lg);
+    }
+
+    .lead-steps {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: var(--space-md);
+      margin-top: var(--space-lg);
+    }
+    .lead-step {
+      display: grid;
+      grid-template-columns: 80px 1fr;
+      gap: var(--space-md);
+      align-items: start;
+      padding: var(--space-md);
+      background: var(--color-white);
+      border: 1px solid var(--color-gray-200);
+      border-radius: var(--radius-lg);
+      transition: box-shadow var(--duration) ease, transform var(--duration) ease;
+    }
+    .lead-step:hover {
+      box-shadow: var(--shadow-md);
+      transform: translateY(-2px);
+    }
+    .lead-step__num {
+      font-family: var(--font-serif);
+      font-style: italic;
+      font-size: 3.5rem;
+      line-height: 1;
+      color: var(--color-accent);
+    }
+    .lead-step__body h3 {
+      font-size: var(--text-lg);
+      font-weight: var(--weight-medium);
+      color: var(--color-black);
+      margin-bottom: 6px;
+    }
+    .lead-step__body p {
+      font-size: var(--text-base);
+      line-height: 1.7;
+      color: var(--color-gray-600);
+      margin: 0;
+    }
+
+    /* Divider */
+    .lead-divider {
+      max-width: 800px;
+      margin: var(--space-xl) auto 0;
+      padding: 0 32px;
+    }
+    .lead-divider__line {
+      height: 1px;
+      background: var(--color-gray-200);
+    }
+
+    /* Visuels section */
+    .lead-visuals {
+      padding: var(--space-xl) 0;
+      background: var(--color-bg);
+    }
+    .lead-visuals__header {
+      max-width: 800px;
+      margin: 0 auto var(--space-lg);
+      padding: 0 32px;
+      text-align: center;
+    }
+    .lead-visuals__header h2 {
+      font-size: clamp(var(--text-xl), 3vw, var(--text-2xl));
+      font-weight: var(--weight-medium);
+      color: var(--color-black);
+      margin-bottom: var(--space-xs);
+    }
+    .lead-visuals__header p {
+      font-size: var(--text-base);
+      color: var(--color-gray-600);
+    }
+
+    .lead-visual {
+      max-width: 900px;
+      margin: 0 auto var(--space-xl);
+      padding: 0 32px;
+    }
+    .lead-visual__meta {
+      display: flex;
+      align-items: center;
+      gap: var(--space-sm);
+      margin-bottom: var(--space-sm);
+    }
+    .lead-visual__num {
+      font-family: var(--font-serif);
+      font-style: italic;
+      font-size: var(--text-md);
+      color: var(--color-accent);
+    }
+    .lead-visual__title {
+      font-size: var(--text-lg);
+      font-weight: var(--weight-medium);
+      color: var(--color-black);
+      margin: 0;
+    }
+    .lead-visual__img {
+      width: 100%;
+      border-radius: var(--radius-lg);
+      display: block;
+      box-shadow: var(--shadow-md);
+      margin-bottom: var(--space-md);
+    }
+
+    /* Prompt box */
+    .lead-prompt {
+      background: var(--color-black);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+    }
+    .lead-prompt__head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 14px 20px;
+      border-bottom: 1px solid rgba(255,255,255,0.1);
+      cursor: pointer;
+      list-style: none;
+      user-select: none;
+    }
+    .lead-prompt__head::-webkit-details-marker { display: none; }
+    .lead-prompt__label {
+      font-family: var(--font-sans);
+      font-size: var(--text-xs);
+      font-weight: var(--weight-semibold);
+      color: rgba(255,255,255,0.8);
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+    .lead-prompt__actions {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .lead-prompt__copy {
+      font-family: var(--font-sans);
+      font-size: var(--text-xs);
+      font-weight: var(--weight-medium);
+      color: var(--color-white);
+      background: rgba(255,255,255,0.1);
+      border: 1px solid rgba(255,255,255,0.2);
+      padding: 6px 14px;
+      border-radius: var(--radius-full);
+      cursor: pointer;
+      transition: background var(--duration) ease;
+    }
+    .lead-prompt__copy:hover { background: rgba(255,255,255,0.2); }
+    .lead-prompt__copy.is-copied {
+      background: var(--color-accent);
+      border-color: var(--color-accent);
+    }
+    .lead-prompt__chevron {
+      color: rgba(255,255,255,0.6);
+      font-size: var(--text-xs);
+      transition: transform var(--duration) ease;
+    }
+    details[open] .lead-prompt__chevron { transform: rotate(180deg); }
+
+    .lead-prompt__body {
+      padding: 20px;
+      max-height: 500px;
+      overflow-y: auto;
+    }
+    .lead-prompt__body pre {
+      font-family: 'SF Mono', 'Monaco', 'Menlo', monospace;
+      font-size: 13px;
+      line-height: 1.7;
+      color: rgba(255,255,255,0.85);
+      white-space: pre-wrap;
+      word-wrap: break-word;
+      margin: 0;
+    }
+
+    /* Final CTA */
+    .lead-cta {
+      padding: 0 0 var(--space-2xl);
+      background: var(--color-bg);
+    }
+    .lead-cta__inner {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: var(--space-xl) var(--space-lg);
+      background: var(--color-black);
+      border-radius: var(--radius-xl);
+      text-align: center;
+    }
+    .lead-cta__inner h2 {
+      font-size: clamp(var(--text-xl), 3vw, var(--text-2xl));
+      font-weight: var(--weight-medium);
+      color: var(--color-white);
+      line-height: 1.3;
+      margin-bottom: var(--space-sm);
+    }
+    .lead-cta__inner p {
+      font-size: var(--text-base);
+      color: rgba(255,255,255,0.6);
+      margin-bottom: var(--space-md);
+      line-height: 1.7;
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      .lead-intro__inner,
+      .lead-visuals__header,
+      .lead-visual { padding-left: 20px; padding-right: 20px; }
+
+      .lead-step {
+        grid-template-columns: 60px 1fr;
+        padding: var(--space-sm);
+      }
+      .lead-step__num { font-size: 2.5rem; }
+      .lead-cta__inner {
+        margin: 0 20px;
+        padding: var(--space-lg) var(--space-md);
+      }
+      .lead-prompt__head {
+        padding: 12px 16px;
+        flex-wrap: wrap;
+        gap: 10px;
+      }
+      .lead-prompt__body { padding: 16px; }
+    }
+  </style>
+
+  <style>
+    /* ===== DA ISMA ELIPSE (rouge #D92825 / bleu #142C82 / noir #0F0B0C) — fond blanc, sans dégradé ===== */
+    :root{--color-accent:#D92825;--color-accent-hover:#B81F1C;--el-blue:#142C82;--el-ink:#0F0B0C;--el-line:#E6E6EA}
+    body{background:#FFFFFF;color:#0F0B0C}
+    .projet-hero,.lead-intro,.lead-visuals,.lead-divider,.lead-cta{background:#FFFFFF!important}
+    .projet-hero__title{color:#0F0B0C}
+    .projet-hero__subtitle,.projet-hero__back{color:#55555F}
+    .projet-hero__title em,.lead-visuals__header h2 em,.lead-cta h2 em{color:#D92825}
+    .projet-hero__tag{background:#142C82;border-color:#142C82;color:#fff}
+    .projet-hero__cat{background:#fff;border-color:#D92825;color:#D92825}
+    .lead-intro__lead{color:#2A2A30}
+    .lead-intro__lead strong{color:#0F0B0C}
+    .lead-step{background:#FFFFFF;border:1px solid var(--el-line);box-shadow:none}
+    .lead-step:nth-child(odd) .lead-step__num{color:#D92825}
+    .lead-step:nth-child(even) .lead-step__num{color:#142C82}
+    .lead-step__body h3{color:#0F0B0C}
+    .lead-step__body p{color:#55555F}
+    .lead-step__body p strong{color:#0F0B0C}
+    .lead-divider__line{background:var(--el-line)}
+    .lead-visuals__header h2,.lead-visual__title{color:#0F0B0C}
+    .lead-visuals__header p{color:#55555F}
+    .lead-visual__num{color:#D92825}
+    .lead-prompt{background:#0F0B0C;border:1px solid #0F0B0C;box-shadow:none}
+    .lead-prompt__head{background:#142C82;border-bottom:1px solid #142C82}
+    .lead-prompt__label{color:#fff}
+    .lead-prompt__copy{background:#D92825;color:#fff}
+    .lead-prompt__copy:hover{background:#B81F1C}
+    .lead-prompt__chevron{color:#fff}
+    .lead-prompt pre{color:#F2F2F5}
+    .lead-cta__inner{background:#FFFFFF!important;border:1px solid var(--el-line);box-shadow:none}
+    .lead-cta h2{color:#0F0B0C}
+    .lead-cta p{color:#55555F}
+    .lead-cta .btn,.btn{background:#D92825;color:#fff;background-image:none}
+    .lead-cta .btn:hover,.btn:hover{background:#B81F1C}
+    .nav__cta,.nav__mobile-cta{background:#D92825!important;color:#fff!important}
+  </style>
+  <style>.lead-visual__note{font-size:var(--text-base);line-height:1.7;color:#55555F;margin:0 0 var(--space-sm)}.lead-visual__note strong{color:#0F0B0C}</style>
+  <link rel="stylesheet" href="/ressources/guide.css">
+  <link rel="icon" type="image/jpeg" href="/ressources/isma.jpg">
+  <style>
+        .fc{max-width:800px;margin:0 auto;padding:0 32px;display:grid;gap:28px}
+    .fc__card{border:1px solid var(--el-line);border-radius:var(--radius-lg);overflow:hidden;background:#fff}
+    .fc__img{display:block;width:100%;height:auto;aspect-ratio:720/507;object-fit:cover;background:#0F0B0C}
+    .fc__body{padding:24px 26px 26px}
+    .fc__num{font-size:var(--text-xs);font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:#D92825;margin:0 0 6px}
+    .fc__title{font-family:var(--ie-display);font-size:1.5rem;line-height:1.1;color:#0F0B0C;margin:0 0 16px}
+    .fc__fonts{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+    .fc__font{border:1px solid var(--el-line);border-radius:14px;padding:16px;display:flex;flex-direction:column;gap:6px;min-width:0}
+    .fc__role{font-size:var(--text-xs);color:#55555F;margin:0}
+    .fc__name{font-size:1.05rem;font-weight:600;color:#0F0B0C;margin:0;overflow-wrap:anywhere}
+    .fc__lic{font-size:var(--text-xs);color:#55555F;margin:0 0 6px;line-height:1.5}
+    .fc__btn{display:inline-flex;align-items:center;justify-content:center;margin-top:auto;background:#D92825;color:#fff;font-weight:600;font-size:.95rem;padding:12px 16px;border-radius:999px;text-decoration:none;text-align:center}
+    .fc__btn:hover{background:#B81F1C}
+    .fc__btn--alt{background:#142C82}
+    .fc__btn--alt:hover{background:#0E2063}
+    .fc__note{font-size:var(--text-sm);color:#55555F;line-height:1.6;margin:0}
+    @media (max-width:640px){.fc{padding:0 20px}.fc__body{padding:20px}.fc__fonts{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="ie-nav">
+    <div class="ie-nav__bar">
+      <a href="/ressources" class="ie-nav__logo">Isma<span>.</span></a>
+      <a href="/ressources" class="ie-nav__link">← Toutes les ressources</a>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <header class="projet-hero">
+    <div class="projet-hero__inner">
+      <div class="projet-hero__meta">
+        <span class="projet-hero__tag">Guide gratuit</span>
+        <span class="projet-hero__cat">Typographie</span>
+      </div>
+      <h1 class="projet-hero__title">4 combos de <em>polices</em> qui passent partout</h1>
+      <p class="projet-hero__subtitle">Les polices de mon reel, avec le lien pour télécharger chacune. Une grasse en haut, une plus fine ou manuscrite en dessous : c'est tout le secret.</p>
+    </div>
+  </header>
+
+  <section class="lead-intro">
+    <div class="lead-intro__inner">
+      <p class="lead-intro__lead">Une seule police, ça fait vite plat. Deux polices qui se ressemblent, ça fait brouillon. La règle qui marche à tous les coups : <strong>une police grasse pour le mot fort</strong>, et <strong>une police fine ou manuscrite juste en dessous</strong>, qui chevauche un peu la première. Garde la même couleur pour les deux, un beige ou un blanc cassé : c'est lisible sur n'importe quelle image. Tu ajouteras ta couleur après.</p>
+    </div>
+    <div class="fc">
+      <article class="fc__card">
+        <img class="fc__img" src="/ressources/font/combo1.jpg" alt="Hanson et Vogue, en beige, Vogue sous Hanson" loading="lazy" width="720" height="507">
+        <div class="fc__body">
+          <p class="fc__num">Combo 01</p>
+          <h2 class="fc__title">Hanson + Vogue</h2>
+          <div class="fc__fonts">
+          <div class="fc__font">
+            <p class="fc__role">En haut · grasse</p>
+            <p class="fc__name">Hanson Bold</p>
+            <p class="fc__lic">Gratuite pour un usage perso.</p>
+            <a class="fc__btn" href="https://befonts.com/hanson-bold-font.html" target="_blank" rel="noopener">Télécharger</a>
+          </div>
+          <div class="fc__font">
+            <p class="fc__role">En bas · serif fine</p>
+            <p class="fc__name">Vogue</p>
+            <p class="fc__lic">Elegant Serif Typeface. Disponible sur Envato Elements.</p>
+            <a class="fc__btn fc__btn--alt" href="https://www.google.com/search?q=Vogue+Elegant+Serif+Typeface+Classic+Luxury+Font+Envato" target="_blank" rel="noopener">Trouver la police</a>
+          </div>
+          </div>
+        </div>
+      </article>
+      <article class="fc__card">
+        <img class="fc__img" src="/ressources/font/combo2.jpg" alt="Rokiest Extrablack au-dessus de Pinland en beige" loading="lazy" width="720" height="507">
+        <div class="fc__body">
+          <p class="fc__num">Combo 02</p>
+          <h2 class="fc__title">Rokiest + Pinland</h2>
+          <div class="fc__fonts">
+          <div class="fc__font">
+            <p class="fc__role">En haut · grasse</p>
+            <p class="fc__name">Rokiest Extrablack</p>
+            <p class="fc__lic">Gratuite pour un usage perso, payante pour un client.</p>
+            <a class="fc__btn" href="https://www.fontspace.com/rokiest-font-f119498" target="_blank" rel="noopener">Télécharger</a>
+          </div>
+          <div class="fc__font">
+            <p class="fc__role">En bas · manuscrite</p>
+            <p class="fc__name">Pinland</p>
+            <p class="fc__lic">Police script. Disponible sur les plateformes de polices.</p>
+            <a class="fc__btn fc__btn--alt" href="https://www.google.com/search?q=Pinland+script+font" target="_blank" rel="noopener">Trouver la police</a>
+          </div>
+          </div>
+        </div>
+      </article>
+      <article class="fc__card">
+        <img class="fc__img" src="/ressources/font/combo3.jpg" alt="Clash Display au-dessus de Savoye en beige" loading="lazy" width="720" height="507">
+        <div class="fc__body">
+          <p class="fc__num">Combo 03</p>
+          <h2 class="fc__title">Clash Display + Savoye</h2>
+          <div class="fc__fonts">
+          <div class="fc__font">
+            <p class="fc__role">En haut · grasse</p>
+            <p class="fc__name">Clash Display (Bold)</p>
+            <p class="fc__lic">Gratuite, même pour un usage pro.</p>
+            <a class="fc__btn" href="https://www.fontshare.com/fonts/clash-display" target="_blank" rel="noopener">Télécharger</a>
+          </div>
+          <div class="fc__font">
+            <p class="fc__role">En bas · manuscrite</p>
+            <p class="fc__name">Savoye LET</p>
+            <p class="fc__lic">Déjà installée sur Mac : cherche-la dans Livre des polices.</p>
+            
+          </div>
+          </div>
+        </div>
+      </article>
+      <article class="fc__card">
+        <img class="fc__img" src="/ressources/font/combo4.jpg" alt="Sequel 100 Black au-dessus de Malibu Sunday en beige" loading="lazy" width="720" height="507">
+        <div class="fc__body">
+          <p class="fc__num">Combo 04</p>
+          <h2 class="fc__title">Sequel 100 + Malibu</h2>
+          <div class="fc__fonts">
+          <div class="fc__font">
+            <p class="fc__role">En haut · grasse</p>
+            <p class="fc__name">Sequel 100 Black</p>
+            <p class="fc__lic">Police payante.</p>
+            <a class="fc__btn" href="https://www.fontspring.com/sku/OGJ1191839" target="_blank" rel="noopener">Voir la police</a>
+          </div>
+          <div class="fc__font">
+            <p class="fc__role">En bas · manuscrite</p>
+            <p class="fc__name">Malibu Sunday Script</p>
+            <p class="fc__lic">Gratuite pour un usage perso.</p>
+            <a class="fc__btn fc__btn--alt" href="https://befonts.com/malibu-sunday-font-duo.html" target="_blank" rel="noopener">Télécharger</a>
+          </div>
+          </div>
+        </div>
+      </article>
+      <p class="fc__note">Les liens mènent aux pages officielles ou aux sites où le créateur partage sa police. Quand une police est gratuite « pour un usage perso », prends la licence pro sur la même page avant de l'utiliser pour un client.</p>
+    </div>
+  </section>
+
+  <div class="lead-divider"><div class="lead-divider__line"></div></div>
+
+  <section class="lead-intro">
+    <div class="lead-intro__inner">
+      <div class="lead-steps">
+        <div class="lead-step">
+          <div class="lead-step__num">01</div>
+          <div class="lead-step__body">
+            <h3>Installe les deux polices</h3>
+            <p>Télécharge, dézippe, puis double-clique sur le fichier <strong>.otf</strong> ou <strong>.ttf</strong> et clique sur Installer. Redémarre ton logiciel de montage pour qu'il les voie.</p>
+          </div>
+        </div>
+        <div class="lead-step">
+          <div class="lead-step__num">02</div>
+          <div class="lead-step__body">
+            <h3>Grasse en haut, manuscrite en bas</h3>
+            <p>Le mot fort en majuscules avec la police grasse. Le second mot juste en dessous, avec la manuscrite <strong>un peu plus large</strong>, qui vient mordre le bas du premier.</p>
+          </div>
+        </div>
+        <div class="lead-step">
+          <div class="lead-step__num">03</div>
+          <div class="lead-step__body">
+            <h3>Même couleur, petite ombre</h3>
+            <p>Les deux en beige, avec une ombre douce sous la manuscrite pour qu'elle se détache de la grasse. Place le tout derrière ta tête : <strong>seul le bas passe derrière tes cheveux</strong>, jamais le milieu.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA : LA SALLE DU TEMPS -->
+  <section class="lead-cta">
+    <div class="lead-cta__inner">
+      <h2>Prêt à passer <em>un cap</em>&nbsp;?</h2>
+      <p>La Salle du Temps ouvre dans quelques mois. Inscris-toi sur la liste d'attente pour être prévenu en premier.</p>
+      <a href="/ressources#ecole" class="btn">Rejoindre la liste d'attente →</a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="ie-foot">
+    <div class="ie-foot__inner">
+      <a href="/ressources" class="ie-foot__logo">Isma<span>.</span></a>
+      <div class="ie-foot__links">
+        <a href="/ressources">Ressources</a>
+        <a href="https://www.instagram.com/isma_elips3/" target="_blank" rel="noopener">Instagram</a>
+        <a href="/ressources#ecole">La Salle du Temps</a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
