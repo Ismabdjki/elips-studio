@@ -1,6 +1,18 @@
 {
   "rewrites": [
     {
+      "source": "/plugin",
+      "destination": "/guide-transitions.html"
+    },
+    {
+      "source": "/transitions",
+      "destination": "/guide-transitions.html"
+    },
+    {
+      "source": "/guide-transitions",
+      "destination": "/guide-transitions.html"
+    },
+    {
       "source": "/light",
       "destination": "/guide-light.html"
     },
